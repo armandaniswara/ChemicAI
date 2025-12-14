@@ -1,0 +1,20 @@
+# Abaikan file model Keras lama & baru
+*.h5
+*.hdf5
+
+# Abaikan folder dataset
+datasets/*
+lib/
+__pycache__/
+
+# Abaikan folder SavedModel (format TensorFlow)
+saved_model/
+*.pb
+
+# Abaikan checkpoint training (file sementara saat training)
+checkpoints/
+*.ckpt
+*.ckpt.index
+*.ckpt.data*
+*.ckpt.index
+*.ckpt.data*
